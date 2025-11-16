@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Jakar.Xml.Tests/Jakar.Xml.Tests.csproj" />
+  <Project Path="Jakar.Xml/Jakar.Xml.csproj" />
+</Solution>
